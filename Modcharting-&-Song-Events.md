@@ -64,8 +64,13 @@ Value 1: Which arrow to hide or show
 # Modchart Variables
 
 srlspd - Arrow scroll speed multiplier
+
 arrowhid - This array contains if the arrows are hidden or not. Example: arrowhid[4]=true (hides bf's left arrow)
+
 arrowoff - Array of arrow offsets
+
 ctls - Explaination coming soon!
+
 camoff - {x,y}
+
 dual - this is optional, this is the VS Immortal dual/trio arrow mode. If set to true, this will be enabled.

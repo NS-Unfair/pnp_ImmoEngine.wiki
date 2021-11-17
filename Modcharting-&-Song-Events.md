@@ -32,15 +32,34 @@ This is a shorter version of offsetarrow + lerp, but I recommend just using the 
 If you want to make a offsetarrow + lerp func, do it yourself, this function is trash.
 
 ### mc_update()
-The modchart
+Your modchart script!
 
 ### mc_init()
 Put your modchart variables after "// modchart vars".
 
 # Song Events
 
-### ct
+## ct (Center Cam)
 Points camera toward girlfriend, used for dual part and at the beginning of the song.
 
-### cr
-Points camera
+## cr (Right Cam)
+Points camera toward boyfriend
+
+## cl (Left Cam)
+Points camera toward opponent
+
+## th (Toggle Arrows Hidden)
+Shows or hides all arrows
+
+## / (Toggle Arrow Hidden)
+Shows or hides one arrow
+
+### Parameters
+Value 1: Which arrow to hide or show
+
+# Modchart Variables
+
+srlspd - Arrow scroll speed multiplier
+arrowhid - This array contains if the arrows are hidden or not. Example: arrowhid[4]=true (hides bf's left arrow)
+arrowoff - Array of arrow offsets
+ctls - 

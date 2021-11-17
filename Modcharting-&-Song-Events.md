@@ -7,7 +7,7 @@ Song Events require you to edit the cmd function in tab 7, this is where all of 
 # How do you create a trigger map?
 
 Basically, these triggers are in a similar layout to notes. It is an array of:
-{Position in song, Event}
+{Position in song (or Note position in the Pico-8 sound editor), Event}
 
 Here's an example of a trigger map:
 
@@ -15,4 +15,32 @@ Here's an example of a trigger map:
 tr_add("0,swap_arrows:24,reset_arrows",0)
 `
 
-swap_arrows is the event that will be called at the beginning of the song.
+Each trigger is split by a ":" or colon.
+
+# Modcharts
+
+## Functions
+
+### offsetarrow(ind, x, y)
+
+ind - The arrow index 0-7, 0-3 being the opponents arrows.
+x - the x offset
+y - the y offset
+
+### oalerp(_ind,_func,_sm,_im,_range,_xy,_lerp)
+This is a shorter version of offsetarrow + lerp, but I recommend just using the offsetarrow function.
+If you want to make a offsetarrow + lerp func, do it yourself, this function is trash.
+
+### mc_update()
+The modchart
+
+### mc_init()
+Put your modchart variables after "// modchart vars".
+
+# Song Events
+
+### ct
+Points camera toward girlfriend, used for dual part and at the beginning of the song.
+
+### cr
+Points camera

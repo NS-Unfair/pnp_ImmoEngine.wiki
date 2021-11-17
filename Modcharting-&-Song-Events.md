@@ -37,6 +37,10 @@ Your modchart script!
 ### mc_init()
 Put your modchart variables after "// modchart vars".
 
+### mc_arrow_color()
+You can use this if you want to, but this isn't necessary. You can delete the code inside of the function if you don't want to use it.
+It is basically the same thing as arrow_color, I'm not going to explain how this works.
+
 # Song Events
 
 ## ct (Center Cam)
@@ -62,4 +66,6 @@ Value 1: Which arrow to hide or show
 srlspd - Arrow scroll speed multiplier
 arrowhid - This array contains if the arrows are hidden or not. Example: arrowhid[4]=true (hides bf's left arrow)
 arrowoff - Array of arrow offsets
-ctls - 
+ctls - Explaination coming soon!
+camoff - {x,y}
+dual - this is optional, this is the VS Immortal dual/trio arrow mode. If set to true, this will be enabled.

@@ -10,7 +10,9 @@ Basically, these triggers are in a similar layout to notes. It is an array of:
 {Position in song, Event}
 
 Here's an example of a trigger map:
+
 `
 tr_add("0,swap_arrows:24,reset_arrows",0)
 `
+
 swap_arrows is the event that will be called at the beginning of the song.
